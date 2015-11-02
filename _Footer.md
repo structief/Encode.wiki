@@ -1,1 +1,1 @@
-*Encode is a Framework by some guy in Belgium.*
+*Encode is a Framework by some guy in Belgium. Do expect magic, but not the Facebook-kind of magic, will you?*
